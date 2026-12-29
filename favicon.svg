@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="64" height="64">
   <title>Sezione 21</title>
   <g fill="#000">
-    <path d="M6 24C7 14 14 9 22 9C32 9 39 14 39 23C39 29 34 34 25 39L6 49V45C16 36 29 28 29 23C29 16 17 15 15 24Z"/>
-    <path d="M41 17L51 9H59V18L49 24V20L41 26Z"/>
-    <path d="M3 58L63 19L59 23V55H49V34L24 48H40V55H9Z"/>
+    <path d="M3 6C3.1 4.25 4.3 3 6 3C7.75 3 8.6 4.1 8.6 5.45C8.6 6.55 8.1 7.25 6.6 8.12L3 10.25V9.45C4.8 7.9 6.9 6.35 6.9 5.55C6.9 4.05 4.5 4.2 4.5 6Z"/>
+    <path d="M9.3 4.4L11 3H12.5V4.8L10.9 5.8V5L9.3 6.35Z"/>
+    <path d="M1 13.35L15 3.65L12.5 6.2V12H10.9V7.45L5.95 10.65H9V12H3.7Z"/>
   </g>
 </svg>
